@@ -1,6 +1,6 @@
 <h2> Units </h2>
 
-Qball asks the user to provide explicitly the units for commands and variables. This makes the input file more readable and less likely to have errors.
+Qball asks the user to provide explicitly the units for commands and variables. This makes the input file more readable and less likely to have errors. Default is for atomic units, however no error message will be given if no units are specified 
 
 <h2>Basic Commands</h2>
 <p>These commands are used to set the basic system details, such as atomic positions, pseudopotentials, and electronic wavefunction properties and convergence.</p>
@@ -52,7 +52,7 @@ atom C3 carbon   2.0 0.0 0.0 bohr 0.0 0.0 0.0 atomicvelocity
 
 <tr>
 <td>set nrowmax </td>
-<td>The nrowmax variable defines the shape of the 2D MPI task distribution, which can significantly affect the performance and time to solution.&nbsp; The optimal value can depend on many factors, including number of atoms, type of pseudopotentials and number of MPI tasks, so it is often worth running several short test runs with different values.&nbsp; A good starting point is a large fraction of the total number of MPI tasks, e.g. 1/4 or 1/8.&nbsp; The default value is 32.
+<td>The nrowmax variable defines the shape of the 2D MPI task distribution, which can significantly affect the performance and time to solution.&nbsp; The optimal value can depend on many factors, including number of atoms, type of pseudopotentials and number of MPI tasks, so it is often worth running several short test runs with different values.&nbsp; A good starting point is a large fraction of the total number of MPI tasks, e.g. 1/4 or 1/8.&nbsp; The default value is 32. For dogwood KNL nodes, nrowmax values of 22 or 44 are good. For Skylake nodes, use an nrowmax of 40. 
 
 <pre>Syntax:
 set nrowmax [value]</pre>
@@ -65,7 +65,7 @@ set nrowmax 32</pre>
 
 <tr>
 <td>set ecut </td>
-<td>The ecut variable defines the wavefunction basis, the value must be followed by its units in dimensions of energy.
+<td>The ecut variable defines the wavefunction basis, the value must be followed by its units in dimensions of energy. Default is Rydberg 
 
 <pre>Syntax:
 set ecut units</pre>
@@ -83,9 +83,17 @@ set ecut 50 rydberg</pre>
 <ul>
 <li>LDA:&nbsp; Ceperley-Alder local density approximation functional, parameterized by Perdew and Zunger.</li>
 <li>PBE:&nbsp; Perdew&ndash;Burke&ndash;Ernzerhof generalized gradient approximation functional.</li>
-<li>BLYP:</li>
-<li>PBEsol:</li>
+<li>BLYP:&nbsp; Becke-Lee-Yang-Parr functional. </li>
+<li>PBEsol:</li> 
 <li>PBErev:</li></ul>
+<li>PBE0:&nbsp; Hybrid density functional [C. Adamo and V. Barone, JCP 110, 6158 (1999)].</li></ul> 
+<li>HF:&nbsp; Hartree-Fock.</li></ul>
+<li>B3LYP:&nbsp; Three-parameter Becke-Lee-Yang-Parr hybrid density functional.</li></ul>
+<li>HSE:&nbsp; Heyd-Scuseria-Ernzerhof 2006 hybrid density functional.</li></ul>
+<li>RSH:&nbsp; Range-separated hybrid density functional [J. Skone et al. Phys. Rev. B 93, 235106 (2016)]. </li></ul>
+<li>BHLYP:&nbsp; Becke “half-and-half” LYP hybrid density functional. </li></ul>
+
+QB@CH can also be compiled with LIBXC for access to meta-GGA XC functionals. Will add new section for this 
 
 <pre>Syntax:
 set xc [exchange-correlation functional]</pre>
