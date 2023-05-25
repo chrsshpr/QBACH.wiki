@@ -85,12 +85,12 @@ set ecut 50 rydberg</pre>
 <li>PBE:&nbsp; Perdew&ndash;Burke&ndash;Ernzerhof generalized gradient approximation functional.</li>
 <li>BLYP:&nbsp; Becke-Lee-Yang-Parr functional. </li>
 <li>PBEsol:</li> 
-<li>PBErev:</li></ul>
-<li>PBE0:&nbsp; Hybrid density functional [C. Adamo and V. Barone, JCP 110, 6158 (1999)].</li></ul> 
-<li>HF:&nbsp; Hartree-Fock.</li></ul>
-<li>B3LYP:&nbsp; Three-parameter Becke-Lee-Yang-Parr hybrid density functional.</li></ul>
-<li>HSE:&nbsp; Heyd-Scuseria-Ernzerhof 2006 hybrid density functional.</li></ul>
-<li>RSH:&nbsp; Range-separated hybrid density functional [J. Skone et al. Phys. Rev. B 93, 235106 (2016)]. </li></ul>
+<li>PBErev:</li>
+<li>PBE0:&nbsp; Hybrid density functional [C. Adamo and V. Barone, JCP 110, 6158 (1999)].</li>
+<li>HF:&nbsp; Hartree-Fock.</li>
+<li>B3LYP:&nbsp; Three-parameter Becke-Lee-Yang-Parr hybrid density functional.</li>
+<li>HSE:&nbsp; Heyd-Scuseria-Ernzerhof 2006 hybrid density functional.</li>
+<li>RSH:&nbsp; Range-separated hybrid density functional [J. Skone et al. Phys. Rev. B 93, 235106 (2016)]. </li>
 <li>BHLYP:&nbsp; Becke “half-and-half” LYP hybrid density functional. </li></ul>
 
 QB@CH can also be compiled with LIBXC for access to meta-GGA XC functionals. Will add new section for this 
