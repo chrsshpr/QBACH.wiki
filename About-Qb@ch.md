@@ -1,4 +1,4 @@
-# QBACH
+# Qb@ch
 Qbox @ Chapel Hill 
 
 Qb@ll (Qbox @ Livermore Lab) code had been maintained at LLNL as a branch of the original/official QBox code, developed by Francois Gygi. Information on the most recent version of Qbox code is found here http://qboxcode.org/doc/html/usage/intro.html#.  
