@@ -915,3 +915,5 @@ set vector_potential_dynamics polarization</pre>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
+
+Updated version of the input commands originally written by Xavier Andrade
