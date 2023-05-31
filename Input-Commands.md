@@ -361,6 +361,7 @@ set run_timer 100 Min </pre>
 <li>EIGVAL:&nbsp; subspace diagonalization is on, only eigenvalues are computed and printed.</li>
 <li>MLWF:&nbsp; Maximally-Localized Wannier Functions are computed.</li>
 <li>MLWFC:&nbsp; Only the centers of the maximally-localized Wannier functions are computed and printed.</li></ul>
+<li>MLWF:&nbsp; Time-Dependent Maximally-Localized Wannier Functions are computed. (Used only with RT-TDDFT) </li>
 Note: Using PSDA for wavefunction dynamics will not work when wf_diag is true.
 
 <pre>Syntax:
@@ -558,6 +559,18 @@ set savedenfreq 100 restart/gs</pre>
 
 </td></tr>
 
+
+<tr>
+<td colspan="1">set saveprojfreq</td>
+<td colspan="1">&nbsp;
+
+<pre>Syntax:
+set savedenfreq [# of steps] [filebase (optional)]</pre>
+
+<pre>Example:
+set saveprojfreq 100 restart/gs</pre>
+
+</td></tr>
 
 <tr>
 <td colspan="1">&nbsp;</td>
