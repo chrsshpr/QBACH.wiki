@@ -550,7 +550,6 @@ set savewffreq 100 restart/gs</pre>
 <tr>
 <td colspan="1">set savedenfreq</td>
 <td colspan="1">&nbsp; 
-Project the wavefunction in RT-TDDFT runs onto a saved wavefunction
 
 <pre>Syntax:
 set savedenfreq [# of steps] [filebase (optional)]</pre>
@@ -564,6 +563,7 @@ set savedenfreq 100 restart/gs</pre>
 <tr>
 <td colspan="1">set saveprojfreq</td>
 <td colspan="1">&nbsp;
+Project the wavefunction in RT-TDDFT runs onto a saved wavefunction
 
 <pre>Syntax:
 set saveprojfreq [# of steps] [filebase (optional)]</pre>
