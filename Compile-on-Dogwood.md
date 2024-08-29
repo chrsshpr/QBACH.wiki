@@ -25,4 +25,4 @@ module load mvapich2_2.3a/intel_17.2
 module load intel/19.4
 ```
 
-Save the following into a $filename$.sh 
+Save the following into ``` file_name.sh ``` and 
