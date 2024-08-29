@@ -94,7 +94,7 @@ set ecut 50 rydberg</pre>
 <li>BHLYP:&nbsp; Becke “half-and-half” LYP hybrid density functional. </li></ul>
 
 <td>Qb@ch can also be compiled with LIBXC for access to select meta-GGA XC functionals. 
-<td>Information on LIBXC, including download and installation can be found at https://www.tddft.org/programs/libxc/. 
+Information on LIBXC, including download and installation can be found at https://www.tddft.org/programs/libxc/. 
 
 <li>SCAN:&nbsp; Strongly Constrained and Appropriately Normed functional [J. Sun et al. Phys. Rev. Lett. 115, 036402 (2015)]. </li></ul>
 <li>TASK:&nbsp; Meta-GGA [Aschebrock, T. and S. Kümmel, Physical Review Research, 1, 3 (2019)]. </li></ul>
