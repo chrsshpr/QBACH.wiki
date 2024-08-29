@@ -96,8 +96,7 @@ set ecut 50 rydberg</pre>
 <p>Qb@ch can also be compiled with LIBXC for access to select meta-GGA XC functionals. 
 Information on LIBXC, including download and installation can be found at https://www.tddft.org/programs/libxc/.</p>
 
-<td colspan="1">set xc</td>
-<td colspan="1">
+<ul>
 <li>SCAN:&nbsp; Strongly Constrained and Appropriately Normed functional [J. Sun et al. Phys. Rev. Lett. 115, 036402 (2015)]. </li></ul>
 <li>TASK:&nbsp; Meta-GGA [Aschebrock, T. and S. Kümmel, Physical Review Research, 1, 3 (2019)]. </li></ul>
 
