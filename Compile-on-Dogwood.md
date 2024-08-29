@@ -59,5 +59,11 @@ export CXXFLAGS=" -g -O3 -DUSE_MPI -DSCALAPACK $INCLUDE $DFLAGS"
 
 # don't need xerces with QBACH
 
-./configure --with-lapack=/21dayscratch/scr/c/h/chrsshpr/Intel/intel/mkl/2024.1/lib/intel64/libmkl_lapack95_lp64.a --prefix=/21dayscratch/scr/c/h/chrsshpr/Victor/test
+./configure --with-lapack=/21dayscratch/scr/c/h/chrsshpr/Intel/intel/mkl/2024.1/lib/intel64/libmkl_lapack95_lp64.a --prefix=/path/to/code
+```
+
+Finally build the code 
+```
+make -j 10
+make install
 ```
