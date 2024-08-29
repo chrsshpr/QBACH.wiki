@@ -97,7 +97,7 @@ set ecut 50 rydberg</pre>
 Information on LIBXC, including download and installation can be found at https://www.tddft.org/programs/libxc/.</p>
 
 <ul>
-<li>SCAN:&nbsp; Strongly Constrained and Appropriately Normed functional [J. Sun et al. Phys. Rev. Lett. 115, 036402 (2015)]. </li></ul>
+<li>SCAN:&nbsp; Strongly Constrained and Appropriately Normed functional [J. Sun et al. Phys. Rev. Lett. 115, 036402 (2015)]. </li>
 <li>TASK:&nbsp; Meta-GGA [Aschebrock, T. and S. Kümmel, Physical Review Research, 1, 3 (2019)]. </li></ul>
 
 
