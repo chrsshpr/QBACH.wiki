@@ -166,6 +166,18 @@ set nempty 10</pre>
 
 </td></tr>
 
+<tr>
+<td>set occ</td>
+<td>The occ command variable is used to set the electronic occupation numbers. Can be used for 1 or more states. The occupation numbers are reset to their default values when modifying the variables nempty and net_charge, and when using commands that change the total number of states (e.g. atom). Occupation must be between 0 and 2. 
+
+
+<pre>Syntax:
+set occ [state #] [occupation] </pre>
+
+<pre>Example:
+set nempty 1 1 </pre>
+
+</td></tr>
 
 <tr>
 <td>set fermi_temp</td>
