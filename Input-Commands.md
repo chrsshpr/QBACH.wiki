@@ -665,17 +665,18 @@ set saveprojfreq [# of steps] [filebase (optional)]</pre>
 <pre>Example:
 set saveprojfreq 100 restart/gs</pre>
 
+<tr>
+<td colspan="1">set save2ndprojfreq</td>
+<td colspan="1">&nbsp;
+Project the wavefunction onto a second saved wavefunction during a RT-TDDFT simulatom.
+
+<pre>Syntax:
+set save2ndprojfreq [# of steps] [filebase (optional)]</pre>
+
+<pre>Example:
+set save2ndprojfreq 100 restart/gs</pre>
+
 </td></tr>
-
-<tr>
-<td colspan="1">&nbsp;</td>
-<td colspan="1">&nbsp;</td></tr>
-
-
-<tr>
-<td colspan="1">&nbsp;</td>
-<td colspan="1">&nbsp;</td></tr>
-
 
 <tr>
 <td>![shell command]</td>
