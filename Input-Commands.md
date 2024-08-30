@@ -260,19 +260,39 @@ run 100 1</pre>
 
 </td></tr>
 
+<tr>
+<td colspan="1">load</td>
+<td colspan="1">
+<p>The load command is used to load data previously saved with the save command. Data is stored in binary.&nbsp; The format flag can be:</p>
+<ul>
+<li>load -states dir/name:&nbsp; loads one binary file per electronic orbital for previously saved electronic states, can be loaded from any parallel distribution.&nbsp;</li>
+<li>load -proj dir/name:&nbsp; loads saved electronic states onto which the current wavefunction can be project onto.</li>
+<li>load -proj2nd dir/name:&nbsp; loads an additional set of electronic states onto which the current wavefunction can be project onto. </li>
+<li>save -xml file.xml:&nbsp; saves a complete system checkpoint in XML format, using the <a href="http://www.quantum-simulation.org/">schema defined by the Gygi group</a>.&nbsp;&nbsp;</li>
+<li>save -vmd dir/name:&nbsp; saves all the orbitals for visualization in VMD CUBE format.</li>
+<li>save -casino dir/name:&nbsp; saves a trial wavefunction for use in CASINO DMC calculations.</li></ul>
+</p>
+
+<pre>Syntax:
+load [format flag] [filebase]</pre>
+
+<pre>Example:
+load -states restart/gs</pre>
+
+</td></tr>
+
 
 <tr>
 <td colspan="1">save</td>
 <td colspan="1">
-<p>The save command is used to checkpoint the simulation, storing the orbitals in binary, xml, CASINO, or one of several visualization formats.&nbsp; The format flag can be:</p>
+<p>The save command is used to checkpoint the simulation, storing the orbitals in binary.&nbsp; The format flag can be:</p>
 <ul>
 <li>save -states dir/name:&nbsp; saves one binary file per electronic orbital, can be loaded from any parallel distribution.&nbsp; The directory dir must exist before the command is called.</li>
 <li>save -dump dir/name:&nbsp; saves one binary file per MPI task.&nbsp; Faster, but can only be loaded on the same number of MPI tasks and nrowmax.</li>
 <li>save -fast dir/name:&nbsp; saves one binary file per N MPI tasks, where N is set to take advantage of specific hardware architecture.&nbsp; For BG/Q, for example, only one file per I/O node is written to avoid contention.&nbsp; Can only be loaded on the same number of tasks and nrowmax.</li>
-<li>save -xml file.xml:&nbsp; saves a complete system checkpoint in XML format, using the <a href="http://www.quantum-simulation.org/">schema defined by the Gygi group</a>.&nbsp;&nbsp;</li>
 <li>save -vmd dir/name:&nbsp; saves all the orbitals for visualization in VMD CUBE format.</li>
 <li>save -casino dir/name:&nbsp; saves a trial wavefunction for use in CASINO DMC calculations.</li></ul>
-<p>Additional details on checkpointing can be found on <ac:link><ri:page ri:content-title="Checkpointing:  file formats and strategies" /><ac:plain-text-link-body><![CDATA[the checkpointing details and strategies page]]></ac:plain-text-link-body></ac:link>.</p>
+</p>
 
 <pre>Syntax:
 save [format flag] [filebase]</pre>
@@ -668,7 +688,7 @@ set saveprojfreq 100 restart/gs</pre>
 <tr>
 <td colspan="1">set save2ndprojfreq</td>
 <td colspan="1">&nbsp;
-Project the wavefunction onto a second saved wavefunction during a RT-TDDFT simulatom.
+Project the wavefunction onto a second saved wavefunction during a RT-TDDFT simulaton.
 
 <pre>Syntax:
 set save2ndprojfreq [# of steps] [filebase (optional)]</pre>
