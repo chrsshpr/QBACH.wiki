@@ -329,6 +329,19 @@ set stress ON</pre>
 </td></tr>
 
 <tr>
+<td colspan="1">apply_electric_field_pulse</td>
+<td colspan="1">Apply an impulsive electric field through the phase of a complex wavefunction(s). Only for gamma-point and complex wavefunctions. Can be used on a single wavefunction or on every wavefuction (i.e. for absorption spectra). Direction must be either 0 (x), 1 (y) or 2 (z). 
+
+<pre>Syntax:
+apply_electric_field_pulse [e_direction] [e_strength] [optional state index #]</pre>
+
+<pre>Example:
+apply_electric_field_pulse 0 0.001 </pre>
+
+</td></tr>
+
+
+<tr>
 <td colspan="1">compute_mlwf</td>
 <td colspan="1">Compute the maximally localized Wannier functions at any point during a DFT or RT-TDDFT simmulation. The position of Wannier centers and the corresponding spreads are printed on output. The value of the electronic, ionic and total dipole are printed. The iterative method stops when the decrease of the spread is sufficiently small between two iterations, or when a maximum number of iterations is reached. In the latter case, the compute_mlwf command can be issued again to try to improve the convergence of the spread minimization. After execution of the compute_mlwf command, the wave functions are maximally localized (i.e. have minimum spread). Computer Physics Communications 155, p.1 (2003) contains additional details on the algorithm and J. Chem. Phys., 150, 194113 (2019) contains details on the extension to RT-TDDFT.
 
