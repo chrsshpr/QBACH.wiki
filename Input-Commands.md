@@ -268,9 +268,7 @@ run 100 1</pre>
 <li>load -states dir/name:&nbsp; loads one binary file per electronic orbital for previously saved electronic states, can be loaded from any parallel distribution.&nbsp;</li>
 <li>load -proj dir/name:&nbsp; loads saved electronic states onto which the current wavefunction can be project onto.</li>
 <li>load -proj2nd dir/name:&nbsp; loads an additional set of electronic states onto which the current wavefunction can be project onto. </li>
-<li>save -xml file.xml:&nbsp; saves a complete system checkpoint in XML format, using the <a href="http://www.quantum-simulation.org/">schema defined by the Gygi group</a>.&nbsp;&nbsp;</li>
-<li>save -vmd dir/name:&nbsp; saves all the orbitals for visualization in VMD CUBE format.</li>
-<li>save -casino dir/name:&nbsp; saves a trial wavefunction for use in CASINO DMC calculations.</li></ul>
+</ul>
 </p>
 
 <pre>Syntax:
