@@ -363,6 +363,30 @@ set alpha_RSH 0.2 </pre>
 </td></tr>
 
 <tr>
+<td colspan="1">beta_RSH</td>
+<td colspan="1"> See the definition of the RSH functional. The default value is 0.25. Value must be between 0 and 1. 
+
+<pre>Syntax:
+set beta_RSH [cofficient] </pre>
+
+<pre>Example:
+set beta_RSH 0.2 </pre>
+
+</td></tr>
+
+<tr>
+<td colspan="1"> mu_RSH</td>
+<td colspan="1"> See the definition of the RSH functional. The default value is 0.11. Value must be greater than zero. 
+
+<pre>Syntax:
+set mu_RSH [cofficient] </pre>
+
+<pre>Example:
+set mu_RSH 1 </pre>
+
+</td></tr>
+
+<tr>
 <td colspan="1">set iprint</td>
 <td colspan="1">The iprint variable controls how often the occupation and eigenvalues are printed to output when empty states are used.&nbsp; The default value is 1, i.e. printing occupation and eigenvalues after every scf iteration.
 
