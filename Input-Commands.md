@@ -340,6 +340,17 @@ apply_electric_field_pulse 0 0.001 </pre>
 
 </td></tr>
 
+<tr>
+<td colspan="1">set caldipfreq</td>
+<td colspan="1">Command to calculate dipole moment from charge density. Default is "OFF". Only use with isolated systems. 
+
+<pre>Syntax:
+set caldipfreq [# of steps]</pre>
+
+<pre>Example:
+set caldipfreq 1 </pre>
+
+</td></tr>
 
 <tr>
 <td colspan="1">compute_mlwf</td>
