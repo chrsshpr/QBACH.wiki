@@ -341,6 +341,28 @@ compute_mlwf </pre>
 </td></tr>
 
 <tr>
+<td colspan="1">alpha_PBE0</td>
+<td colspan="1"> The alpha_PBE0 variable defines the coefficient multiplying the Hartree-Fock exchange energy in the PBE0 exchange-correlation functional. The default value is 0.25. Value must be between 0 and 1. 
+
+<pre>Syntax:
+set alpha_PBE0 [HF cofficient] </pre>
+
+<pre>Example:
+set alpha_PBE0 0.2 </pre>
+
+<tr>
+<td colspan="1">alpha_RSH</td>
+<td colspan="1"> See the definition of the RSH functional. The default value is 0. Value must be between 0 and 1. 
+
+<pre>Syntax:
+set alpha_RSH [cofficient] </pre>
+
+<pre>Example:
+set alpha_RSH 0.2 </pre>
+
+</td></tr>
+
+<tr>
 <td colspan="1">set iprint</td>
 <td colspan="1">The iprint variable controls how often the occupation and eigenvalues are printed to output when empty states are used.&nbsp; The default value is 1, i.e. printing occupation and eigenvalues after every scf iteration.
 
