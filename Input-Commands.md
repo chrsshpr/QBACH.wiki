@@ -300,6 +300,22 @@ save -states restart/gs</pre>
 
 </td></tr>
 
+<tr>
+<td colspan="1">plot</td>
+<td colspan="1">
+<p>The plot command is used to save the atoms in xyz format alone or along with the density in VMD cube file format. Individual wavefunctions can also be saved in cube format. &nbsp; The format flag can be:</p>
+<ul>
+<li>plot filename:&nbsp; plots atoms in xyz format.</li>
+<li>save -density filename:&nbsp; plot atoms and density in cube format.</li>
+<li>save -wf [n] filename:&nbsp; plot atoms and wf [n] in cube format.</li>
+
+<pre>Syntax:
+plot [format flag] [filename]</pre>
+
+<pre>Example:
+plot -density gs</pre>
+
+</td></tr>
 
 <tr>
 <td colspan="1">quit</td>
